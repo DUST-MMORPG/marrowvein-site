@@ -284,7 +284,11 @@ section { padding: 5.5rem 0; }
 .doc { padding: 5rem 0 6rem; }
 .doc .wrap { max-width: 720px; }
 .doc h1 { font-size: clamp(2rem, 5vw, 2.8rem); margin: 0 0 1rem; }
+.doc h2 { font-size: 1.15rem; margin: 1.75rem 0 .5rem; letter-spacing: 0; }
 .doc p { color: var(--muted); }
+.doc ul { color: var(--muted); margin: 0 0 1rem 1.15rem; padding: 0; }
+.doc li { margin: .3rem 0; }
+.doc code { font-size: .92em; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 920px) {
