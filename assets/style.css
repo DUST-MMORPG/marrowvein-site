@@ -1,5 +1,5 @@
 /* Marrowvein — static site styles. No external fonts or resources: brand fonts are self-hosted, embedded below as
-   base64 data URIs (source files: assets/fonts/). Marrowvein Rune and Marrowvein Book are original Marrowvein typefaces
+   base64 data URIs (the font source files are kept in the Marrowvein brand kit, not in this repo). Marrowvein Rune and Marrowvein Book are original Marrowvein typefaces
    drawn by our own code; no third-party font data, no notices owed. (c) 2026 Marrowvein. */
 @font-face {
   font-family: "Marrowvein Rune";
