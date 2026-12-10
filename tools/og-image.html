@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Marrowvein social card (build template)</title>
+  <!-- Build template for assets/og-image.jpg. Not a site page: it is not linked, not in the sitemap, and
+       tools/build-og-image.ps1 renders it at exactly 1200x630. It reuses the live hero styles from
+       assets/style.css (fonts, moon, red planet, stars, treeline); the gem and rule under the name are part of the wordmark SVG so the card matches the home page. -->
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="../assets/style.css">
+  <style>
+    html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; background: #0c0b10; }
+    .og-hero { width: 1200px; height: 630px; min-height: 630px; padding: 0; }
+    .og-hero::before { width: 431px; right: -110px; top: 70px; }
+    .og-hero::after { width: 42px; left: 166px; top: 137px; }
+    .og-hero .treeline { height: 96px; }
+    .og-hero .hero-inner { max-width: 1000px; }
+    .og-hero .status-pill { margin-bottom: 1.1rem; }
+    .og-hero h1 { margin-bottom: 1.05rem; }
+    .og-hero .tagline { font-size: 24px; margin-bottom: 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero og-hero">
+      <div class="stars" aria-hidden="true"></div>
+      <div class="treeline" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <span class="status-pill">Pre-alpha &middot; in development</span>
+        <h1><img src="../assets/logo/marrowvein-wordmark.svg" alt="Marrowvein" width="760" height="178"></h1>
+        <p class="tagline">A gritty, dangerous world where your crimes follow you.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
