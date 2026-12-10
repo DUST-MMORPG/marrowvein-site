@@ -1,0 +1,3 @@
+# GitHub Pages builds this site with Jekyll. Keep the social-card build tools out of the published site.
+exclude:
+  - tools
